@@ -1,0 +1,90 @@
+/* =========================================================
+   Drivus — Responsive breakpoints & RTL
+   Tested at: 320 / 375 / 390 / 430 / 768 / 1024 / 1280 / 1440 / 1920
+   ========================================================= */
+
+/* ---------- RTL (Arabic) ---------- */
+html[dir="rtl"] .hero-actions,
+html[dir="rtl"] .nav-actions,
+html[dir="rtl"] .car-actions,
+html[dir="rtl"] .contact-form .field-row { direction: rtl; }
+
+html[dir="rtl"] .kicker::before { order: 2; }
+html[dir="rtl"] .booking-card,
+html[dir="rtl"] .fleet-grid,
+html[dir="rtl"] .services-grid { direction: rtl; }
+
+/* ---------- ≤1280px ---------- */
+@media (max-width: 1280px) {
+  .fleet-grid { grid-template-columns: repeat(2, 1fr); }
+  .features { grid-template-columns: repeat(2, 1fr); }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- ≤1024px ---------- */
+@media (max-width: 1024px) {
+  .booking-card { grid-template-columns: repeat(2, 1fr); }
+  .booking-card > .btn { grid-column: 1 / -1; }
+  .story { grid-template-columns: 1fr; }
+  .story img { aspect-ratio: 16/9; }
+  .vehicle-layout { grid-template-columns: 1fr; }
+  .vehicle-panel { position: static; }
+  .contact-layout { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- ≤900px : nav collapses ---------- */
+@media (max-width: 900px) {
+  .nav-links:not(.mobile-menu .nav-links) { display: none; }
+  .nav-actions .language-switcher { display: none; }
+  .menu-toggle { display: inline-flex; }
+  .hero-scroll-cue { display: none; }
+  .steps { grid-template-columns: 1fr; }
+}
+
+/* ---------- ≤768px ---------- */
+@media (max-width: 768px) {
+  :root { --header-h: 72px; }
+  .topbar .container { font-size: 0.7rem; }
+  .topbar span:last-child { display: none; }
+
+  .hero { min-height: 640px; }
+  .hero-content { padding-bottom: 6.5rem; }
+  .hero-actions .btn { flex: 1; }
+  .hero-controls { flex-direction: column-reverse; align-items: flex-start; gap: 0.9rem; }
+
+  .booking { margin-top: -40px; }
+  .booking-card { grid-template-columns: 1fr; }
+
+  .fleet-grid, .features, .services-grid { grid-template-columns: 1fr; }
+
+  .cta { flex-direction: column; align-items: flex-start; }
+
+  .contact-form .field-row { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .copyright { flex-direction: column; text-align: center; }
+
+  .whatsapp-float .whatsapp-text { display: none; }
+  .whatsapp-float { padding: 0.75em; }
+}
+
+/* ---------- ≤430px ---------- */
+@media (max-width: 430px) {
+  .hero-copy h1 { font-size: 2.15rem; }
+  .hero-dots { gap: 0.4rem; }
+  .hero-dot { width: 22px; }
+  .section-head { flex-direction: column; align-items: flex-start; }
+  .car-actions { flex-direction: column; }
+}
+
+/* ---------- ≤375px ---------- */
+@media (max-width: 375px) {
+  .container { padding-inline: 1rem; }
+  .hero-copy h1 { font-size: 1.9rem; }
+  .btn { padding: 0.85em 1.4em; font-size: 0.86rem; }
+}
+
+/* ---------- ≥1920px : cap line-length on very large screens ---------- */
+@media (min-width: 1920px) {
+  :root { --container: 1360px; }
+}

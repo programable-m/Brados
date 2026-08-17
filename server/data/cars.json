@@ -1,0 +1,134 @@
+[
+  {
+    "id": "sandero",
+    "brand": "Dacia",
+    "model": "Sandero",
+    "year": 2023,
+    "category": "Economy",
+    "pricePerDay": 250,
+    "currency": "MAD",
+    "transmission": "Manual",
+    "fuel": "Petrol",
+    "seats": 5,
+    "doors": 5,
+    "luggage": 2,
+    "airConditioning": true,
+    "description": "A light, easy-to-drive city car that is ideal for exploring Tangier and getting around comfortably on a budget.",
+    "images": [
+      "assets/images/car-sandero.jpg",
+      "assets/images/car-sandero-2.jpg"
+    ],
+    "features": ["Air conditioning", "Bluetooth audio", "Power steering", "ABS"],
+    "availability": true
+  },
+  {
+    "id": "logan",
+    "brand": "Dacia",
+    "model": "Logan",
+    "year": 2023,
+    "category": "Sedan",
+    "pricePerDay": 280,
+    "currency": "MAD",
+    "transmission": "Manual",
+    "fuel": "Petrol",
+    "seats": 5,
+    "doors": 4,
+    "luggage": 3,
+    "airConditioning": true,
+    "description": "A spacious, reliable sedan with a generous boot — a practical choice for families and longer trips around Morocco.",
+    "images": [
+      "assets/images/car-logan.jpg",
+      "assets/images/car-logan-2.jpg"
+    ],
+    "features": ["Air conditioning", "Large boot", "Bluetooth audio", "ABS"],
+    "availability": true
+  },
+  {
+    "id": "duster",
+    "brand": "Dacia",
+    "model": "Duster",
+    "year": 2023,
+    "category": "SUV",
+    "pricePerDay": 350,
+    "currency": "MAD",
+    "transmission": "Manual",
+    "fuel": "Diesel",
+    "seats": 5,
+    "doors": 5,
+    "luggage": 3,
+    "airConditioning": true,
+    "description": "A capable, comfortable SUV suited to city driving and weekend trips beyond Tangier, including unpaved roads.",
+    "images": [
+      "assets/images/car-duster.jpg",
+      "assets/images/car-duster-2.jpg"
+    ],
+    "features": ["Air conditioning", "Cruise control", "Rear parking sensors", "ABS"],
+    "availability": true
+  },
+  {
+    "id": "tiguan",
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "year": 2024,
+    "category": "Premium SUV",
+    "pricePerDay": 600,
+    "currency": "MAD",
+    "transmission": "Automatic",
+    "fuel": "Diesel",
+    "seats": 5,
+    "doors": 5,
+    "luggage": 3,
+    "airConditioning": true,
+    "description": "A refined, automatic premium SUV that combines comfort and presence — a strong choice for business travel or touring in style.",
+    "images": [
+      "assets/images/car-tiguan.jpg",
+      "assets/images/car-tiguan-2.jpg"
+    ],
+    "features": ["Automatic transmission", "Climate control", "Cruise control", "Reversing camera", "Apple CarPlay / Android Auto"],
+    "availability": true
+  },
+  {
+    "id": "touareg",
+    "brand": "Volkswagen",
+    "model": "Touareg",
+    "year": 2024,
+    "category": "Luxury SUV",
+    "pricePerDay": 900,
+    "currency": "MAD",
+    "transmission": "Automatic",
+    "fuel": "Diesel",
+    "seats": 5,
+    "doors": 5,
+    "luggage": 4,
+    "airConditioning": true,
+    "description": "Our flagship luxury SUV — powerful, quiet and beautifully finished, built for long-distance comfort across Morocco.",
+    "images": [
+      "assets/images/car-touareg.jpg",
+      "assets/images/car-touareg-2.jpg"
+    ],
+    "features": ["Automatic transmission", "Leather seats", "Climate control", "360° camera", "Adaptive cruise control"],
+    "availability": true
+  },
+  {
+    "id": "kia-sportage-2026",
+    "brand": "Kia",
+    "model": "Sportage 2026",
+    "year": 2026,
+    "category": "Premium SUV",
+    "pricePerDay": 700,
+    "currency": "MAD",
+    "transmission": "Automatic",
+    "fuel": "Petrol",
+    "seats": 5,
+    "doors": 5,
+    "luggage": 3,
+    "airConditioning": true,
+    "description": "The latest-generation Sportage — a modern, well-equipped SUV with the newest safety and infotainment features.",
+    "images": [
+      "assets/images/kia-sportage-2026-1.jpg",
+      "assets/images/kia-sportage-2026-4.jpg"
+    ],
+    "features": ["Automatic transmission", "Climate control", "Lane assist", "Reversing camera", "Apple CarPlay / Android Auto"],
+    "availability": true
+  }
+]
